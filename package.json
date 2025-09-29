@@ -1,0 +1,15 @@
+{
+  "name": "juegoaspirantes",
+  "version": "1.0.0",
+  "description": "Juego serio estilo Hoshi Saga para aspirantes de la Universidad de San Buenaventura Medellín. Los estudiantes aprenden sobre procesos de inscripción mientras resuelven puzzles y ganan premios.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
